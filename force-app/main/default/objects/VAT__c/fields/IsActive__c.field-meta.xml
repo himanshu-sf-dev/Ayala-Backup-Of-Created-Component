@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsActive__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether this VAT rate is currently active and available for use in tax calculations.</description>
+    <inlineHelpText>Check this box to activate the VAT rate. Uncheck it to deactivate without deleting the record.</inlineHelpText>
+    <label>IsActive</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Percentage__c</fullName>
+    <description>The VAT percentage applied to transactions.</description>
+    <inlineHelpText>Enter the VAT rate as a percentage (e.g., 5% or 12%). This value will be used directly in tax calculations.</inlineHelpText>
+    <label>Percentage</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

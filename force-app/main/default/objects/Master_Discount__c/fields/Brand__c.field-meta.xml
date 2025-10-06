@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brand__c</fullName>
+    <description>Represents the brand to which the discount applies. This ensures that discounts are correctly associated with the relevant product line or brand category.</description>
+    <inlineHelpText>Select the brand this discount is associated with. Discounts will only apply to products from this brand.</inlineHelpText>
+    <label>Brand</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>MCus_Brand</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order__c</fullName>
+    <description>Defines the sequence in which discounts should be applied. For example, a discount with order 1 will be applied before a discount with order 2. This ensures consistent calculation logic when multiple discounts are available.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Defines the sequence in which discounts are applied. Lower numbers (e.g., 1) are applied before higher numbers (e.g., 2, 3).</inlineHelpText>
+    <label>Order</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

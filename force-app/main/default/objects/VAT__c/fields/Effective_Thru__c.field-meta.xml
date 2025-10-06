@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Effective_Thru__c</fullName>
+    <description>The date until which this VAT rate remains valid.</description>
+    <inlineHelpText>Select the end date when this VAT rate should expire. Leave blank if the rate is ongoing.</inlineHelpText>
+    <label>Effective Thru</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>
